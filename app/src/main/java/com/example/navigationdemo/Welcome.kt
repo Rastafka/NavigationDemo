@@ -28,6 +28,7 @@ fun Welcome(onNavigation: (NavKey) -> Unit, name: String = "") {
             )
             Spacer(modifier = Modifier.size(30.dp))
             Button(onClick = {
+                onNavigation(ProfileScreen)
             }) {
                 Text(text = "Set up your Profile")
             }
