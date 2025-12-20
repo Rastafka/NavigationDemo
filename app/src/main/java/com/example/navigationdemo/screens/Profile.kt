@@ -1,5 +1,4 @@
-package com.example.navigationdemo
-
+package com.example.navigationdemo.screens
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Spacer
@@ -12,7 +11,6 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
-
 @Composable
 fun Profile(onClearBackStack: () -> Unit) {
     Box(
@@ -26,8 +24,7 @@ fun Profile(onClearBackStack: () -> Unit) {
                 style = MaterialTheme.typography.headlineSmall
             )
             Spacer(modifier = Modifier.size(30.dp))
-            Button(onClick = {
-                onClearBackStack()
+            Button(onClick = {onClearBackStack()
             }) {
                 Text(text = "Go Home")
             }

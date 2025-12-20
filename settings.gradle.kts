@@ -21,4 +21,3 @@ dependencyResolutionManagement {
 
 rootProject.name = "Navigation Demo"
 include(":app")
- 
